@@ -1,0 +1,14 @@
+{
+  "asOf": null,
+  "markets": {"global": null, "sp500": null, "topix": null, "usdjpy": null},
+  "regimes": [],
+  "summary": null,
+  "funds": [],
+  "themes": [],
+  "drivers": [],
+  "risks": [],
+  "holdings": null,
+  "macro": null,
+  "flows": null,
+  "marketView": null
+}

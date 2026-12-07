@@ -1,14 +1,17 @@
 {
+  "schemaVersion": "2.0",
   "asOf": null,
-  "markets": {"global": null, "sp500": null, "topix": null, "usdjpy": null},
-  "regimes": [],
-  "summary": null,
-  "funds": [],
+  "riskFreeRateAnnual": null,
+  "assets": [],
+  "series": [],
+  "notes": {
+    "holdings": "",
+    "macro": "",
+    "flows": "",
+    "marketView": "",
+    "drivers": [],
+    "risks": []
+  },
   "themes": [],
-  "drivers": [],
-  "risks": [],
-  "holdings": null,
-  "macro": null,
-  "flows": null,
-  "marketView": null
+  "dataStatus": "empty-template"
 }

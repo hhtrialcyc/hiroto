@@ -1,125 +1,50 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101a2a">
-<title>INVESTMENT VIEW | Market Research</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101a2a">
+<title>INVESTMENT VIEW | Mutual Fund Research</title>
 <style>
-:root{--bg:#0b1220;--panel:#121e30;--panel2:#17263b;--line:#263850;--txt:#eef4fb;--muted:#9fb0c5;--green:#4bd3a3;--red:#ff7c83;--amber:#f2c36b;--blue:#83b9ff}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-header{padding:20px max(16px,calc((100vw - 1120px)/2));background:#101a2a;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
-.brand{font-size:11px;letter-spacing:.18em;color:var(--blue);font-weight:700}.head{display:flex;align-items:center;justify-content:space-between;gap:12px}.head h1{font-size:21px;margin:3px 0}.stamp{font-size:11px;color:var(--muted);text-align:right}
-nav{display:flex;gap:7px;overflow:auto;padding:12px 0 0;scrollbar-width:none}nav button,.btn{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:9px 13px;border-radius:9px;white-space:nowrap;font-size:12px;cursor:pointer}nav button.active,.btn.primary{background:#24436a;border-color:#3c6593;color:white}
-main{max-width:1120px;margin:auto;padding:18px 16px 48px}.notice{border:1px solid #66552f;background:#2b261b;color:#f4d99b;padding:12px 14px;border-radius:11px;margin-bottom:16px;font-size:12px}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:15px;min-width:0}.card h3{margin:0 0 10px;font-size:13px}.muted{color:var(--muted)}.tiny{font-size:11px;color:var(--muted)}.metric{font-size:25px;font-weight:700;letter-spacing:-.03em;margin:6px 0}.empty{color:var(--muted);font-size:12px;padding:12px 0}.section{margin:22px 0 10px;display:flex;justify-content:space-between;align-items:end;gap:12px}.section h2{font-size:17px;margin:0}.tag{font-size:10px;border:1px solid var(--line);border-radius:20px;padding:3px 8px;color:var(--muted)}
-.two{display:grid;grid-template-columns:1.25fr .75fr;gap:12px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:500}td:last-child,th:last-child{text-align:right}.pos{color:var(--green)}.neg{color:var(--red)}.neutral{color:var(--amber)}
-.bar{height:7px;border-radius:8px;background:#263850;overflow:hidden;margin:8px 0}.bar span{display:block;height:100%;background:var(--blue)}
-.panel-title{font-size:13px;font-weight:700;margin-bottom:8px}.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}
-.tabs{display:none}.tabs.active{display:block}.pill{display:inline-block;border-radius:20px;background:#20364f;color:#c7ddf8;padding:3px 8px;font-size:10px;margin:2px}
-input,select,textarea{background:#0d1726;border:1px solid var(--line);color:var(--txt);padding:10px;border-radius:8px;width:100%;font:inherit}textarea{min-height:130px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.foot{border-top:1px solid var(--line);margin-top:24px;padding-top:14px;color:var(--muted);font-size:11px}
-@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.three{grid-template-columns:1fr}.head h1{font-size:18px}.stamp{font-size:10px}main{padding:14px 12px 36px}.card{padding:13px}table{font-size:11px}th,td{padding:8px 5px}}
-</style>
-</head>
+:root{--bg:#0b1220;--panel:#121e30;--panel2:#17263b;--line:#263850;--txt:#eef4fb;--muted:#9fb0c5;--green:#4bd3a3;--red:#ff7c83;--amber:#f2c36b;--blue:#83b9ff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header{padding:18px max(16px,calc((100vw - 1120px)/2));background:#101a2a;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}.head{display:flex;justify-content:space-between;gap:12px;align-items:center}.brand{font-size:11px;letter-spacing:.18em;color:var(--blue);font-weight:700}h1{font-size:21px;margin:3px 0}.stamp{text-align:right;color:var(--muted);font-size:11px}nav{display:flex;gap:7px;overflow:auto;padding-top:12px}button,.btn{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:9px 13px;border-radius:9px;white-space:nowrap;font-size:12px;cursor:pointer}nav button.active,.primary{background:#24436a;border-color:#3c6593;color:white}main{max-width:1120px;margin:auto;padding:18px 16px 48px}.notice{border:1px solid #66552f;background:#2b261b;color:#f4d99b;padding:12px 14px;border-radius:11px;margin-bottom:16px;font-size:12px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.two{display:grid;grid-template-columns:1.25fr .75fr;gap:12px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:15px;min-width:0}.card h3{margin:0 0 10px;font-size:13px}.tiny{font-size:11px;color:var(--muted)}.metric{font-size:25px;font-weight:700;margin:6px 0}.section{margin:22px 0 10px;display:flex;justify-content:space-between;align-items:end;gap:12px}.section h2{font-size:17px;margin:0}.tag{font-size:10px;border:1px solid var(--line);border-radius:20px;padding:3px 8px;color:var(--muted)}.tabs{display:none}.tabs.active{display:block}.empty{color:var(--muted);padding:12px 0;font-size:12px}.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{color:var(--muted);font-weight:500}td:last-child,th:last-child{text-align:right}.pos{color:var(--green)}.neg{color:var(--red)}.neutral{color:var(--amber)}.scroll{overflow:auto}input,select,textarea{background:#0d1726;border:1px solid var(--line);color:var(--txt);padding:10px;border-radius:8px;width:100%;font:inherit}textarea{min-height:140px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.foot{border-top:1px solid var(--line);margin-top:24px;padding-top:14px;color:var(--muted);font-size:11px}.tabs label{display:block;margin:10px 0 5px}.kpi{font-size:22px;font-weight:700}.good{color:var(--green)}.warn{color:var(--amber)}@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.three{grid-template-columns:1fr}h1{font-size:18px}main{padding:14px 12px 36px}.card{padding:13px}table{font-size:11px}th,td{padding:8px 5px}}
+</style></head>
 <body>
-<header><div class="head"><div><div class="brand">INVESTMENT VIEW / MARKET RESEARCH</div><h1>市場分析ダッシュボード</h1></div><div class="stamp">SBI証券取扱対象を想定<br><span id="asof">データ未設定</span></div></div>
-<nav>
-<button class="active" data-tab="overview">Overview</button><button data-tab="performance">3M Performance</button><button data-tab="outlook">1Y Outlook</button><button data-tab="themes">Themes</button><button data-tab="update">ChatGPT更新</button>
-</nav></header>
-<main>
-<div class="notice" id="dataNotice">初期状態：市場データは未投入です。数値を推測で埋めず、ChatGPTで調査・検証したデータセットを読み込む設計です。</div>
-<section class="tabs active" id="overview">
-<div class="grid">
-<div class="card"><div class="tiny">GLOBAL EQUITY</div><div class="metric" id="globalRet">—</div><div class="tiny">3か月リターン / ベンチマーク</div></div>
-<div class="card"><div class="tiny">S&P 500</div><div class="metric" id="spRet">—</div><div class="tiny">3か月リターン / ベンチマーク</div></div>
-<div class="card"><div class="tiny">TOPIX</div><div class="metric" id="jpRet">—</div><div class="tiny">3か月リターン / ベンチマーク</div></div>
-<div class="card"><div class="tiny">USD / JPY</div><div class="metric" id="fx">—</div><div class="tiny">為替 / データ基準日</div></div>
-</div>
-<div class="section"><h2>市場レジーム</h2><span class="tag">定性評価</span></div>
-<div class="two">
-<div class="card"><div class="panel-title">主要市場の状況</div><div id="regimes" class="empty">市場データの読み込み待ち</div></div>
-<div class="card"><div class="panel-title">今後1年の投資環境</div><div id="summary" class="empty">見通しデータの読み込み待ち</div></div>
-</div>
-<div class="section"><h2>主要ファンド・指数ウォッチ</h2><span class="tag">SBI取扱可否は要確認</span></div>
-<div class="card"><div id="watchlist" class="empty">ファンド・指数データの読み込み待ち</div></div>
-</section>
-<section class="tabs" id="performance">
-<div class="section"><h2>直近3か月パフォーマンス</h2><span class="tag">実績値</span></div>
-<div class="card"><div class="tiny">比較指標：ファンド公式ベンチマークを優先。補助的に共通指数も表示。</div><div id="perfTable" class="empty">データ未設定</div></div>
-<div class="section"><h2>指標の定義</h2></div><div class="three">
-<div class="card"><h3>リターン</h3><div class="tiny">分配金再投資を含むトータルリターンを優先。通貨ベースを明記。</div></div>
-<div class="card"><h3>標準偏差</h3><div class="tiny">日次リターンから算出した年率換算値。算出期間・頻度を統一。</div></div>
-<div class="card"><h3>シャープレシオ</h3><div class="tiny">(年率リターン − 無リスク金利) ÷ 年率標準偏差。金利の通貨基準を統一。</div></div>
-</div>
-</section>
-<section class="tabs" id="outlook">
-<div class="section"><h2>1年見通し・超過リターン</h2><span class="tag">予測 / 実績と分離</span></div>
-<div class="card"><div id="outlookTable" class="empty">見通しデータ未設定</div></div>
-<div class="section"><h2>判断根拠</h2></div>
-<div class="three">
-<div class="card"><h3>① 保有銘柄・セクター</h3><div id="holdings" class="empty">未取得</div></div>
-<div class="card"><h3>② マクロ環境</h3><div id="macro" class="empty">未取得</div></div>
-<div class="card"><h3>③ 資金流出入</h3><div id="flows" class="empty">未取得</div></div>
-</div>
-<div class="section"><h2>④ 市場見通し・⑤ リスク</h2></div>
-<div class="two"><div class="card"><h3>市場見通し</h3><div id="marketView" class="empty">未取得</div></div><div class="card"><h3>上昇要因 / 下落リスク</h3><div id="risks" class="empty">未取得</div></div></div>
-</section>
-<section class="tabs" id="themes">
-<div class="section"><h2>株式テーマ・セクター</h2><span class="tag">テーマ別比較</span></div>
-<div class="grid" id="themeCards"><div class="card empty">テーマデータ未設定</div></div>
-<div class="section"><h2>テーマ評価の観点</h2></div>
-<div class="card"><div class="tiny">成長率・利益率・バリュエーション・資金フロー・金利感応度・為替感応度・集中リスク・ベンチマーク超過リターンを横並びで評価します。</div></div>
-</section>
-<section class="tabs" id="update">
-<div class="section"><h2>ChatGPTからデータを更新</h2><span class="tag">個人情報なし</span></div>
-<div class="card">
-<p class="tiny">運用方法：このチャットで「市場データを更新して」と依頼 → 調査済みデータセット(JSON)を受け取る → 下の欄に貼り付けて反映。SBI口座情報・保有状況・取引履歴は扱いません。</p>
-<textarea id="jsonInput" placeholder='ChatGPTが作成したデータJSONをここに貼り付け'></textarea>
-<div class="actions"><button class="btn primary" id="apply">データを反映</button><button class="btn" id="loadLatest">公開JSONを読み込む</button><label class="btn" for="fileInput">JSONファイルを選択</label><input id="fileInput" type="file" accept=".json,application/json" style="display:none"><button class="btn" id="export">現在のデータをJSON出力</button><button class="btn" id="reset">表示を初期化</button></div>
-<p class="tiny" id="updateStatus">データセットの形式は下記のサンプルを参照。</p>
-<details><summary class="tiny">データ形式のサンプル</summary><pre class="tiny" style="white-space:pre-wrap">{
- "asOf":"2026-12-06",
- "markets":{"global":"数値または説明","sp500":"数値または説明","topix":"数値または説明","usdjpy":"数値または説明"},
- "regimes":[{"name":"米国株","view":"中立","detail":"根拠"}],
- "summary":"総合見通し",
- "funds":[{"name":"全世界株式","return3m":null,"volatility":null,"sharpe":null,"benchmark":"MSCI ACWI","excess":null,"outlook":"中立","base":null,"bull":null,"bear":null,"confidence":"中"}],
- "themes":[{"name":"AI・半導体","view":"中立","detail":"根拠","risk":"主なリスク"}],
- "drivers":["利益成長","設備投資"],
- "risks":["金利上昇","バリュエーション調整"],
- "holdings":"構成銘柄・セクターの要点",
- "macro":"金利・為替・インフレ",
- "flows":"資金流出入の状況",
- "marketView":"今後1年の市場見通し"
-}</pre></details>
-</div>
-<div class="foot">データ取得は公開市場データを利用。投資信託の基準価額・資金フロー等は取得元の対応状況により未取得となる場合があります。免責：情報整理・比較分析ツールです。将来予測はシナリオであり、投資成果を保証しません。</div>
-</section>
+<header><div class="head"><div><div class="brand">INVESTMENT VIEW / MUTUAL FUND RESEARCH</div><h1>市場分析ダッシュボード</h1></div><div class="stamp">投資信託専用<br><span id="asof">データ未設定</span></div></div><nav><button class="active" data-tab="overview">Overview</button><button data-tab="performance">3M Performance</button><button data-tab="outlook">1Y Outlook</button><button data-tab="themes">Themes</button><button data-tab="update">データ更新</button></nav></header>
+<main><div class="notice" id="notice">初期状態：実際の市場データは未投入です。データ未取得の指標は推測で補完しません。</div>
+<section class="tabs active" id="overview"><div class="grid"><div class="card"><div class="tiny">投資信託</div><div class="metric" id="fundCount">—</div><div class="tiny">登録数</div></div><div class="card"><div class="tiny">データ基準日</div><div class="metric" style="font-size:17px" id="dateMetric">—</div><div class="tiny">価格履歴</div></div><div class="card"><div class="tiny">評価対象</div><div class="metric" id="validCount">—</div><div class="tiny">3か月評価可能</div></div></div><div class="section"><h2>投資信託一覧</h2><span class="tag">実績データ</span></div><div class="card" id="overviewTable" class="scroll"><div class="empty">データ待ち</div></div><div class="section"><h2>データ品質</h2></div><div class="card" id="quality"><div class="empty">価格履歴を読み込むと、各系列の件数・期間・出典を表示します。</div></div></section>
+<section class="tabs" id="performance"><div class="section"><h2>直近3か月の定量評価</h2><span class="tag">価格履歴から自動計算</span></div><div class="card scroll" id="performanceTable"><div class="empty">価格履歴データ未設定</div></div><div class="section"><h2>計算定義</h2></div><div class="three"><div class="card"><h3>3か月リターン</h3><div class="tiny">直近約63営業日のトータルリターン系列。開始・終了値の比率から計算。</div></div><div class="card"><h3>年率標準偏差</h3><div class="tiny">日次リターンの標本標準偏差 × √252。</div></div><div class="card"><h3>シャープレシオ</h3><div class="tiny">（日次平均×252 − 年率無リスク金利）÷ 年率標準偏差。通貨基準を統一。</div></div></div><p class="tiny">※3か月リターンとシャープレシオは異なる期間概念です。シャープレシオは履歴全体（最大252営業日）から年率換算し、無リスク金利の入力と30日以上の履歴がある場合のみ算出します。分配金を含まない系列は価格リターンです。ベンチマーク超過は通貨・比較期間が一致する場合のみ表示します。</p></section>
+<section class="tabs" id="outlook"><div class="section"><h2>1年見通し</h2><span class="tag">予測と実績を分離</span></div><div class="card scroll" id="outlookTable"><div class="empty">見通しデータ未設定</div></div><div class="three"><div class="card"><h3>保有銘柄・セクター</h3><div id="holdings" class="tiny">未取得</div></div><div class="card"><h3>マクロ環境</h3><div id="macro" class="tiny">未取得</div></div><div class="card"><h3>資金フロー</h3><div id="flows" class="tiny">未取得</div></div></div><div class="two" style="margin-top:12px"><div class="card"><h3>市場見通し</h3><div id="marketView" class="tiny">未取得</div></div><div class="card"><h3>上昇要因・下落リスク</h3><div id="risks" class="tiny">未取得</div></div></div></section>
+<section class="tabs" id="themes"><div class="section"><h2>テーマ・セクター評価</h2><span class="tag">定性分析</span></div><div class="grid" id="themeCards"><div class="card empty">テーマデータ未設定</div></div></section>
+<section class="tabs" id="update"><div class="section"><h2>投資信託データの更新</h2><span class="tag">公開情報のみ</span></div><div class="card"><p class="tiny">ChatGPTなどで作成した market_data.json を選択、または貼り付けてください。投資信託の価格系列は実際の出典・基準日・通貨・分配金調整方法を含めます。SBI口座情報・保有状況・取引履歴は取り扱いません。</p><label>JSONファイル</label><input id="fileInput" type="file" accept=".json,application/json"><label>JSONテキスト</label><textarea id="jsonInput" placeholder="market_data.json の内容"></textarea><div class="actions"><button class="primary" id="apply">検証して反映</button><button id="loadLatest">公開JSONを読み込む</button><button id="export">JSONを書き出す</button><button id="reset">端末内データを消去</button></div><p class="tiny" id="status">読み込み待ち</p><details><summary class="tiny">JSON形式の仕様を見る</summary><pre class="tiny" style="white-space:pre-wrap">{
+ "schemaVersion":"2.0",
+ "asOf":"YYYY-MM-DD",
+ "riskFreeRateAnnual":0.01,
+ "assets":[{"id":"fund-example","type":"fund","name":"投資信託名","currency":"JPY","benchmarkId":"benchmark-id","seriesId":"series-fund","source":"公式運用会社","sourceUrl":"https://example.com","asOf":"YYYY-MM-DD","returnMethod":"totalReturnIndex","outlook":{"view":"中立","bear":-0.2,"base":0.05,"bull":0.15,"confidence":"中"}}],
+ "series":[{"id":"series-fund","assetId":"fund-example","kind":"totalReturnIndex","currency":"JPY","source":"公式運用会社","asOf":"YYYY-MM-DD","points":[{"date":"YYYY-MM-DD","value":100.0}]}],
+ "notes":{"holdings":"","macro":"","flows":"","marketView":"","drivers":[],"risks":[]},
+ "themes":[]
+}
+
+投資信託は分配金再投資込みの totalReturnIndex を推奨。
+NAVや調整後終値しかない場合は、その方式をkind/returnMethodに明記し、トータルリターンと誤認しないこと。</pre></details></div><div class="foot">本ツールは公開市場情報の整理・比較用です。データの正確性・利用条件は各提供元に従います。投資助言ではなく、将来の成果を保証しません。</div></section>
 </main>
 <script>
-let data=null;
-const $=id=>document.getElementById(id);
-document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.tabs').forEach(x=>x.classList.remove('active'));b.classList.add('active');$(''+b.dataset.tab).classList.add('active')}));
-function esc(v){return String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function cell(v){return v===null||v===undefined?'—':typeof v==='number'?v.toFixed(2):esc(v)}
-function render(d){data=d;$('asof').textContent=d.asOf?'基準日 '+d.asOf:'基準日未設定';$('dataNotice').textContent='データ反映済み：'+(d.asOf||'基準日未設定')+'。各数値は出典・通貨・算出条件を確認してください。';
-$('globalRet').textContent=cell(d.markets?.global);$('spRet').textContent=cell(d.markets?.sp500);$('jpRet').textContent=cell(d.markets?.topix);$('fx').textContent=cell(d.markets?.usdjpy);
-$('regimes').innerHTML=(d.regimes||[]).map(x=>`<div class="row"><b>${esc(x.name)}</b><span>${esc(x.view)}</span></div><div class="tiny">${esc(x.detail)}</div>`).join('')||'データなし';
-$('summary').textContent=d.summary||'データなし';
-$('watchlist').innerHTML=table(d.funds||[],['name','return3m','benchmark','excess','outlook'],['ファンド','3Mリターン','ベンチマーク','超過リターン','1年判断']);
-$('perfTable').innerHTML=table(d.funds||[],['name','return3m','volatility','sharpe','benchmark','excess'],['ファンド','3Mリターン','年率標準偏差','シャープ','ベンチマーク','超過リターン']);
-$('outlookTable').innerHTML=table(d.funds||[],['name','outlook','bear','base','bull','confidence'],['ファンド/テーマ','判断','弱気','基本','強気','確度']);
-$('holdings').textContent=d.holdings||'データなし';$('macro').textContent=d.macro||'データなし';$('flows').textContent=d.flows||'データなし';$('marketView').textContent=d.marketView||'データなし';
-$('risks').innerHTML='<b class="pos">上昇要因</b><br>'+(d.drivers||[]).map(esc).join('<br>')+'<br><br><b class="neg">下落リスク</b><br>'+(d.risks||[]).map(esc).join('<br>');
-$('themeCards').innerHTML=(d.themes||[]).map(t=>`<div class="card"><h3>${esc(t.name)}</h3><div class="metric" style="font-size:18px">${esc(t.view)}</div><div class="tiny">${esc(t.detail)}</div><div class="tiny" style="margin-top:9px;color:var(--red)">リスク：${esc(t.risk)}</div></div>`).join('')||'<div class="card empty">テーマデータなし</div>';
-$('updateStatus').textContent='最終反映：'+(d.asOf||'日付なし');
-}
-function table(rows,keys,labels){if(!rows.length)return 'データなし';return '<div style="overflow:auto"><table><thead><tr>'+labels.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+keys.map(k=>'<td>'+cell(r[k])+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
-function applyData(d){render(d);try{localStorage.setItem('investmentViewLatest',JSON.stringify(d));$('updateStatus').textContent='反映・端末内保存済み：'+(d.asOf||'基準日未設定')}catch(e){$('updateStatus').textContent='画面には反映しましたが、端末内保存に失敗しました。'}}
-$('apply').onclick=()=>{try{applyData(JSON.parse($('jsonInput').value));}catch(e){$('updateStatus').textContent='JSON形式を確認してください：'+e.message}};
-if($('fileInput'))$('fileInput').onchange=async e=>{const f=e.target.files?.[0];if(!f)return;try{const d=JSON.parse(await f.text());$('jsonInput').value=JSON.stringify(d,null,2);applyData(d)}catch(err){$('updateStatus').textContent='ファイルを読み込めません：'+err.message}};
-if($('loadLatest'))$('loadLatest').onclick=async()=>{try{const r=await fetch('./data/latest_analysis.json?ts='+Date.now());if(!r.ok)throw new Error('latest_analysis.jsonが見つかりません');const d=await r.json();$('jsonInput').value=JSON.stringify(d,null,2);applyData(d)}catch(e){$('updateStatus').textContent=e.message+'。JSONファイルを選択して読み込んでください。'}};
-try{const saved=localStorage.getItem('investmentViewLatest');if(saved)render(JSON.parse(saved));}catch(e){}
-$('export').onclick=()=>{if(!data){$('updateStatus').textContent='出力するデータがありません';return}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='investment-view-data.json';a.click();URL.revokeObjectURL(a.href)};
-$('reset').onclick=()=>{data=null;location.reload()};
-</script>
-</body></html>
+'use strict';
+let dataset=null;const $=id=>document.getElementById(id);const fmtPct=x=>Number.isFinite(x)?(x*100).toFixed(2)+'%':'—';const fmtNum=x=>Number.isFinite(x)?x.toFixed(2):'—';
+function esc(v){return String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.tabs').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab));}));
+function validate(d){if(!d||d.schemaVersion!=='2.0'||!Array.isArray(d.assets)||!Array.isArray(d.series))throw Error('schemaVersion 2.0 / assets / series が必要です');const ids=new Set(d.series.map(s=>s.id));for(const s of d.series){if(!Array.isArray(s.points))throw Error('series.points が配列ではありません');let prev='';for(const p of s.points){if(!/^\d{4}-\d{2}-\d{2}$/.test(p.date)||!Number.isFinite(Number(p.value))||Number(p.value)<=0)throw Error('価格点の日付またはvalueが不正です');if(prev&&p.date<=prev)throw Error('価格点は日付昇順・重複なしにしてください');prev=p.date;}}for(const a of d.assets){if(!['fund','benchmark'].includes(a.type))throw Error('asset.typeはfund/benchmark');if(a.seriesId&&!ids.has(a.seriesId))throw Error('seriesIdが見つかりません: '+a.seriesId);}return true;}
+function sampleStd(a){if(a.length<2)return NaN;const m=a.reduce((x,y)=>x+y,0)/a.length;return Math.sqrt(a.reduce((s,x)=>s+(x-m)**2,0)/(a.length-1));}
+function calc(series,rf=0.01){if(!series||series.points.length<2)return {};const p=series.points;const end=p[p.length-1];const cutoff=new Date(end.date+'T00:00:00Z');cutoff.setUTCDate(cutoff.getUTCDate()-92);let startIndex=p.findIndex(x=>new Date(x.date+'T00:00:00Z')>=cutoff);if(startIndex<0||startIndex>=p.length-1)startIndex=Math.max(0,p.length-64);const start=p[startIndex];const ret3m=end.value/start.value-1;const daily=[];for(let i=1;i<p.length;i++)daily.push(p[i].value/p[i-1].value-1);const recent=daily.slice(-Math.min(252,daily.length));const vol=sampleStd(recent)*Math.sqrt(252);const mean=recent.reduce((a,b)=>a+b,0)/recent.length;const annual=mean*252;const sharpe=vol>0&&Number.isFinite(rf)&&recent.length>=30?(annual-rf)/vol:NaN;return {return3m:ret3m,volatility:vol,sharpe,points:p.length,from:start.date,to:end.date,latest:end.value};}
+function table(rows,headers){if(!rows.length)return '<div class="empty">対象データなし</div>';return '<div class="scroll"><table><thead><tr>'+headers.map(h=>'<th>'+h[1]+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+headers.map(h=>'<td>'+((h[2]?h[2](r):esc(r[h[0]]))??'—')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';}
+function render(d){dataset=d;const map=new Map(d.series.map(s=>[s.id,s]));const benchmarkMap=new Map(d.assets.filter(a=>a.type==='benchmark').map(a=>[a.id,a]));const assets=d.assets.filter(a=>a.type==='fund').map(a=>{const rf=d.riskFreeRateAnnual==null?NaN:Number(d.riskFreeRateAnnual);const metrics=calc(map.get(a.seriesId),rf);const bm=benchmarkMap.get(a.benchmarkId);const bmMetrics=bm?calc(map.get(bm.seriesId),rf):{};const comparable=bm&&a.currency===bm.currency&&metrics.from===bmMetrics.from&&metrics.to===bmMetrics.to;return {...a,metrics,benchmarkName:bm?.name||a.benchmarkId||'—',benchmarkReturn:bmMetrics.return3m,excess:comparable&&Number.isFinite(metrics.return3m)&&Number.isFinite(bmMetrics.return3m)?metrics.return3m-bmMetrics.return3m:NaN};});const funds=assets;const valid=assets.filter(a=>Number.isFinite(a.metrics.return3m)).length;$('asof').textContent='基準日 '+(d.asOf||'未設定');$('notice').textContent='データ反映済み：'+(d.asOf||'基準日未設定')+'。各指標は価格系列から計算。分配金込み系列か、通貨・対象期間が一致するかを確認してください。';$('fundCount').textContent=funds.length;$('dateMetric').textContent=d.asOf||'—';$('validCount').textContent=valid;
+const hs=[['name','名称'],['type','種別',r=>'投資信託'],['currency','通貨'],['return3m','3Mリターン',r=>fmtPct(r.metrics.return3m)],['benchmarkName','ベンチマーク'],['excess','超過リターン',r=>fmtPct(r.excess)],['volatility','年率リスク',r=>fmtPct(r.metrics.volatility)],['sharpe','シャープ',r=>fmtNum(r.metrics.sharpe)]];$('overviewTable').innerHTML=table(assets,hs);
+const ps=[['name','名称'],['type','種別',r=>'投資信託'],['return3m','3Mリターン',r=>fmtPct(r.metrics.return3m)],['volatility','年率標準偏差',r=>fmtPct(r.metrics.volatility)],['sharpe','シャープレシオ',r=>fmtNum(r.metrics.sharpe)],['benchmarkName','ベンチマーク'],['excess','超過リターン',r=>fmtPct(r.excess)],['metrics','対象期間',r=>r.metrics.from&&r.metrics.to?esc(r.metrics.from)+'〜'+esc(r.metrics.to):'—']];$('performanceTable').innerHTML=table(assets,ps);
+$('quality').innerHTML=table(d.series.map(s=>({id:s.id,source:s.source||'未記載',kind:s.kind||'未記載',n:s.points.length,range:s.points.length?s.points[0].date+'〜'+s.points[s.points.length-1].date:'—',currency:s.currency||'—'})),[['id','系列ID'],['kind','調整方式'],['currency','通貨'],['n','件数'],['range','期間'],['source','出典']]);
+$('outlookTable').innerHTML=table(assets.filter(a=>a.outlook).map(a=>({name:a.name,...a.outlook})),[['name','名称'],['view','判断'],['bear','弱気',r=>fmtPct(r.bear)],['base','基本',r=>fmtPct(r.base)],['bull','強気',r=>fmtPct(r.bull)],['confidence','確度']]);const n=d.notes||{};$('holdings').textContent=n.holdings||'未取得';$('macro').textContent=n.macro||'未取得';$('flows').textContent=n.flows||'未取得';$('marketView').textContent=n.marketView||'未取得';$('risks').innerHTML='<b class="good">上昇要因</b><br>'+(n.drivers||[]).map(esc).join('<br>')+'<br><br><b class="neg">下落リスク</b><br>'+(n.risks||[]).map(esc).join('<br>');$('themeCards').innerHTML=(d.themes||[]).map(t=>'<div class="card"><h3>'+esc(t.name)+'</h3><div class="kpi">'+esc(t.view)+'</div><div class="tiny">'+esc(t.detail)+'</div><p class="tiny neg">リスク：'+esc(t.risk)+'</p></div>').join('')||'<div class="card empty">テーマデータ未設定</div>';$('status').textContent='反映完了：'+(d.asOf||'基準日未設定')+' / '+assets.length+'資産・'+d.series.length+'系列';}
+function apply(d){validate(d);render(d);try{localStorage.setItem('investmentViewV2',JSON.stringify(d));}catch(e){}$('jsonInput').value=JSON.stringify(d,null,2);}
+$('apply').onclick=()=>{try{apply(JSON.parse($('jsonInput').value));}catch(e){$('status').textContent='反映できません：'+e.message;}};
+$('fileInput').onchange=async e=>{const f=e.target.files?.[0];if(!f)return;try{$('jsonInput').value=await f.text();apply(JSON.parse($('jsonInput').value));}catch(err){$('status').textContent='ファイルを読み込めません：'+err.message;}};
+$('loadLatest').onclick=async()=>{try{const r=await fetch('./data/latest_analysis.json?ts='+Date.now());if(!r.ok)throw Error('data/latest_analysis.json が見つかりません');const d=await r.json();apply(d);}catch(e){$('status').textContent=e.message;}};
+$('export').onclick=()=>{if(!dataset){$('status').textContent='書き出すデータがありません';return;}const blob=new Blob([JSON.stringify(dataset,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='market_data.json';a.click();URL.revokeObjectURL(a.href);};
+$('reset').onclick=()=>{localStorage.removeItem('investmentViewV2');dataset=null;location.reload();};
+(async()=>{try{const saved=localStorage.getItem('investmentViewV2');if(saved){apply(JSON.parse(saved));return;}const r=await fetch('./data/latest_analysis.json');if(r.ok)apply(await r.json());}catch(e){$('status').textContent='データ未設定：'+e.message;}})();
+</script></body></html>
